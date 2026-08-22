@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <Header>
+      <h1>Task Manager</h1>
+  </Header>
+
+<main>
+  <section  class="task-form-section">
+   <form id="task-form">
+      <div>
+        <label>Task Title</label>
+        <input
+          type="text"
+          id="task-title"
+          placeholder="Example: Learn JavaScript">
+
+            <div>
+        <label>Description</label>
+        <textarea
+          id="task-description"
+          placeholder="Write task details"
+        ></textarea>
+      </div> 
+       <div>
+        <section class="filter-section">
+  <label>Filter by Priority</label
+        <label>Priority</label>
+        <select id="task-priority">
+          <option value="low">Low</option>
+          <option value="medium">Medium</option>
+          <option value="high">High</option>
+        </select>
+        </section>
+      </div>
+         <div>
+        <label>Due Date</label>
+        <input type="date" id="task-date">
+      </div>
+
+      <button type="submit">Add Task</button>
+    </form>
+  </section>
+   <section class="task-list-section">
+    <h2>My Tasks</h2>
+
+    <div id="task-list">
+      
+    </div>
+  </section>
+
+  <section class="search-section">
+  <label>Search Tasks</label>
+
+  <input
+    type="text"
+    id="search-input"
+    placeholder="Search by task title"
+  >
+</section>
+</main>
+
+  <script src="app.js"></script>
+</body>
+</html>
